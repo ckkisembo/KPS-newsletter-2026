@@ -76,7 +76,11 @@ export const galleries = [
       { src: img('images/spinoffs/diaspora/lilian_2.jpg') },
       { src: img('images/spinoffs/diaspora/diaspora_1.jpg') },
       { src: img('images/spinoffs/diaspora/lilian_at_work.jpg') },
+      { src: img('images/spinoffs/diaspora/diaspora.jpg') },
       { src: img('images/spinoffs/diaspora/diaspora_3.jpg') },
+      { src: img('images/spinoffs/diaspora/milestones_met.mp4') },
+      { src: img('images/spinoffs/diaspora/lilian_out_about.jpg') },
+      { src: img('images/spinoffs/diaspora/petero.jpg') },
     ],
   },
 ];

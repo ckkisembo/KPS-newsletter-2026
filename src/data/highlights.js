@@ -17,7 +17,7 @@ export const rotaryStory = {
   // (right-click the file > Properties > Details) so the page can fit it without cropping.
   photos: [
     {
-      src: img('/images/highlights/anthony_silver.jpg'),
+      src: img('/images/highlights/anthony_silver.JPG'),
       alt: 'Crystal plaque from Rotary Kampala South reading South Silver Legends, Celebrating 25 Years of Service, presented to Anthony Mwandha, November 2026',
       caption: 'The “South Silver Legends” plaque presented to Anthony Mwandha by Rotary Kampala South, celebrating 25 years of service (November 2026)',
       width: 960,
@@ -62,7 +62,7 @@ export const supportCallout = {
     'Our own childhood school gave every one of us our start. As we reconnect with each other, let us keep reconnecting with the school that brought us together, and keep up our support for it.',
   ],
   // Optional. Delete this line to hide it.
-  howToHelp: ' Nathan, Martha, Carol KM, Titus and Anita are a call away for any ideas on how we can continue to be of help ',
+  howToHelp: ' Nathan, Martha N, Carol KM, Titus and Anita are a call away for any ideas on how we can continue to be of help ',
 };
 
 // ——— Reconnecting Across Decades, by Nathan Wasolo (left of the page, under Ian Update) ———
@@ -103,7 +103,7 @@ export const shoutOuts = [
 
 // ——— The adverts (right of the page). To add one, put the file in public/images/news/ and add a line. ———
 export const adverts = [
-  { src: img('/images/news/bbbakery.mp4'), mediaType: 'video' },
-  { src: img('/images/news/sonnyad.jpg') },
-  { src: img('/images/news/marare_coffee_flyer.jpg') },
+  { src: img('/images/highlights/bbbakery.mp4'), mediaType: 'video' },
+  { src: img('/images/highlights/sonnyad.jpg') },
+  { src: img('/images/highlights/marare_coffee_flyer.png') },
 ];

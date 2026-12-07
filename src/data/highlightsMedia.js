@@ -25,7 +25,7 @@ export const visitSlides = [
 
 // Right column, under Nathan's article
 export const adsAfterNathan = [
-  { src: img('/images/news/marare_coffee_flyer.jpg') },
+  { src: img('/images/highlights/marare_coffee_flyer.png') },
 ];
 
 // Right column, under "Keep Supporting Our School"
@@ -33,6 +33,6 @@ export const adsAfterReminder = [ ];
 
 // Left column, under Shout Outs
 export const adsAfterShoutOuts = [
-  { src: img('/images/news/sonnyad.jpg') },
-  { src: img('/images/news/bbbakery.mp4'), mediaType: 'video' },
+  { src: img('/images/highlights/sonnyad.jpg') },
+  { src: img('/images/highlights/bbbakery.mp4'), mediaType: 'video' },
 ];
