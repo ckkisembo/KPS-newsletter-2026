@@ -227,3 +227,707 @@ footer p {
   letter-spacing: 0.05em;
 }
 
+/* ——— Add this to the bottom of public/styles.css ——— */
+
+/* ——— Kicker: small label above a headline ——— */
+.article-kicker {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #8B6914;
+  margin-bottom: 0.25rem;
+}
+
+/* ——— Tabs (companion articles) ——— */
+.article-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.25rem;
+  border-bottom: 1px solid #e0d0b8;
+}
+
+.article-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 0.375rem 0.375rem 0 0;
+  padding: 0.5rem 1rem;
+  margin-bottom: -1px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #a89070;
+  cursor: pointer;
+}
+
+.article-tab:hover {
+  color: #5a3e1b;
+}
+
+.article-tab.active {
+  background: #faf3e4;
+  border-color: #e0d0b8;
+  border-bottom: 1px solid #faf3e4;
+  color: #5a3e1b;
+}
+
+/* ——— Article headline and byline ——— */
+.article-title {
+  font-size: 2rem;
+  color: #5a3e1b;
+  margin-bottom: 0.25rem;
+}
+
+.article-byline {
+  font-style: italic;
+  color: #7a6652;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+/* ——— Article text in newspaper columns ———
+   column-width lets the browser decide how many columns fit: 1 in a narrow slot, 3 when full width */
+.article-body {
+  column-width: 17rem;
+  column-gap: 2rem;
+  column-rule: 1px solid #e0d0b8;
+}
+
+.article-body p {
+  color: #5a4630;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  orphans: 3;
+  widows: 3;
+}
+
+/* Drop cap on the first paragraph */
+.article-body p:first-child::first-letter {
+  float: left;
+  font-family: "Playfair Display", serif;
+  font-size: 3.4rem;
+  line-height: 0.85;
+  padding: 0.2rem 0.5rem 0 0;
+  color: #8B6914;
+}
+
+/* Small diamond to mark the end of the article */
+.article-body p:last-child::after {
+  content: " ◆";
+  color: #8B6914;
+}
+
+/* ——— Author card ——— */
+.author-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #c9a96e;
+}
+
+.author-photo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #c9a96e;
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  color: #5a3e1b;
+  margin: 0;
+}
+
+.author-meta {
+  font-size: 0.8rem;
+  color: #7a6652;
+  margin: 0;
+}
+
+.author-meta a {
+  color: #8B6914;
+}
+
+.companion-link {
+  margin-left: auto;
+  background: #8B6914;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.companion-link:hover {
+  background: #6d5210;
+}
+
+/* ——— Spotlight (Q&A feature) ——— */
+.spotlight-headline {
+  font-size: 1.4rem;
+  color: #5a3e1b;
+  margin-bottom: 1rem;
+}
+
+/* Photos show at their natural shape, so nothing gets cropped */
+.spotlight-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+}
+
+/* The grey placeholder (shown only if a photo file is missing) */
+.img-placeholder.spotlight-photo {
+  display: flex;
+  aspect-ratio: 4 / 3;
+}
+
+.spotlight-columns {
+  column-width: 16rem;
+  column-gap: 1.75rem;
+  column-rule: 1px solid #e0d0b8;
+}
+
+/* Keep each question together with its answer */
+.spotlight-columns .qa-block {
+  break-inside: avoid;
+}
+
+/* ——— Author photo placeholder (shown until a photo is added) ——— */
+.author-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9cfc4;
+  color: #7a6652;
+  font-size: 0.6rem;
+}
+
+/* ——— Column holding the golf photos (no box: the photos sit straight on the page) ——— */
+.photo-column {
+  height: 100%;
+}
+
+/* sticky: the photos stay in view as you scroll past the long columns beside them.
+   Base layout (wide screens and phones): one column, in the order photo, quote, photo */
+.photo-sticky {
+  position: sticky;
+  top: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.photo-sticky > * {
+  min-width: 0;
+}
+
+.photo-sticky .pull-quote {
+  margin: 0;
+}
+
+/* Mid-size screens: two columns. The tall portrait photo takes the whole left side,
+   the group photo sits top right, and the quote fills the space beneath it. */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .photo-sticky {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+  .photo-first  { grid-column: 1; grid-row: 1 / span 2; }
+  .photo-second { grid-column: 2; grid-row: 1; }
+  .photo-quote  { grid-column: 2; grid-row: 2; }
+}
+
+/* ——— Golf interview panel: the author card sits at the bottom of the column ——— */
+.spotlight-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.spotlight-panel .spotlight-columns {
+  margin-bottom: 1.5rem;
+}
+
+/* Interview text set at the same comfortable reading size as the articles */
+.spotlight-panel .panel-text {
+  color: #5a4630;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.spotlight-panel .qa-question {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.spotlight-panel .qa-block {
+  margin-bottom: 1.4rem;
+}
+
+.spotlight-panel .author-card {
+  margin-top: auto;
+}
+
+/* ——— Feature essay (full-width article at the top of LifeStyle) ——— */
+.feature-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.article-standfirst {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #7a6652;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+/* Pull quote that cuts across every column of the article text */
+.article-body .article-pullquote {
+  column-span: all;
+  margin: 0.5rem 0 1.5rem;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.article-body .article-pullquote footer {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 0.85rem;
+  font-style: normal;
+}
+
+/* ——— Add everything below to the bottom of public/styles.css ——— */
+
+/* ═════════════ TRIBUTES PAGE ═════════════ */
+
+/* Quiet palette for remembrance: soft ivory with a muted charcoal-brown accent.
+   (Ian Update keeps the page's usual warm gold, which is what signals the change of tone.) */
+.panel-tribute {
+  background: #f3efe8;
+  border: 1px solid #d6ccbb;
+  border-top: 4px solid #6b5a48;
+}
+
+.panel-tribute .article-kicker { color: #6b5a48; }
+.panel-tribute .article-title,
+.panel-tribute .essay-title { color: #3f2f22; }
+.panel-tribute .article-byline { color: #7a6a58; }
+.panel-tribute .article-body { column-rule-color: #d6ccbb; }
+.panel-tribute .article-body p,
+.panel-tribute .essay-body p { color: #4a3d30; }
+.panel-tribute .article-body p:first-child::first-letter,
+.panel-tribute .essay-body > p:first-of-type::first-letter { color: #6b5a48; }
+
+/* The closing lines of a tribute: no box, just a thin rule above and below */
+.panel-tribute .article-pullquote {
+  background: transparent;
+  border-left: none;
+  border-top: 1px solid #c9b99a;
+  border-bottom: 1px solid #c9b99a;
+  border-radius: 0;
+  color: #3f2f22;
+  margin: 1rem 0 0.5rem;
+  padding: 1.5rem 2rem;
+}
+
+.feature-header .article-byline { margin-bottom: 0.75rem; }
+
+/* ——— Photo band: photos side by side at equal height, nothing cropped ——— */
+.photo-band {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  max-width: 56rem;
+  margin: 0 auto 2rem;
+}
+
+.photo-band-item {
+  margin: 0;
+  min-width: 0;
+}
+
+.photo-band-img,
+.essay-photo-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.14);
+}
+
+/* the grey placeholder (only seen if a photo file is missing) */
+.img-placeholder.photo-band-img,
+.img-placeholder.essay-photo-img {
+  display: flex;
+}
+
+.photo-band-caption {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #7a6a58;
+  text-align: center;
+}
+
+/* on phones the photos stack */
+@media (max-width: 575.98px) {
+  .photo-band { flex-direction: column; }
+  .photo-band-item { flex: none !important; }
+}
+
+/* ——— Tribute essays (single column, photo with text wrapping around it) ——— */
+.essay-header { margin-bottom: 1rem; }
+
+.essay-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.essay-body p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/* drop cap on the opening paragraph only */
+.essay-body > p:first-of-type::first-letter {
+  float: left;
+  font-family: "Playfair Display", serif;
+  font-size: 3.2rem;
+  line-height: 0.85;
+  padding: 0.2rem 0.45rem 0 0;
+  color: #8B6914;
+}
+
+.essay-photo {
+  float: left;
+  width: 38%;
+  margin: 0.25rem 1.25rem 1rem 0;
+}
+
+@media (max-width: 575.98px) {
+  .essay-photo {
+    float: none;
+    width: 100%;
+    max-width: 20rem;
+    margin: 0 auto 1rem;
+  }
+}
+
+/* closing lines, centred under the text */
+.essay-closing {
+  clear: both;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #c9b99a;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.essay-closing p {
+  font-size: inherit;
+  color: #3f2f22;
+  margin-bottom: 0.5rem;
+}
+
+/* ——— In Memoriam list ——— */
+.memoriam-title {
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: #3f2f22;
+  border-bottom: 1px solid #d6ccbb;
+}
+
+.memoriam-intro {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #7a6a58;
+}
+
+.memoriam-entry {
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px dashed #cdbfaa;
+}
+
+.memoriam-entry:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.memoriam-name {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #3f2f22;
+}
+
+.memoriam-relation {
+  margin: 0;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: #7a6a58;
+}
+
+.memoriam-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.75rem;
+  color: #9a8a76;
+}
+
+/* ——— Layout helpers ——— */
+
+/* two boxes stacked in one column */
+.stack-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.stack-col > .panel { height: auto; }
+.stack-col > .panel:last-child { flex-grow: 1; }
+
+/* small heading with a rule running off to the right */
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0 1rem;
+  font-size: 1.3rem;
+  color: #4a3728;
+}
+.section-heading::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #d6ccbb;
+}
+
+/* ◆ with a rule on each side: marks the move from one mood to another */
+.section-break {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2.5rem 0 1.75rem;
+  color: #c9a96e;
+}
+.section-break::before,
+.section-break::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #e0d0b8;
+}
+
+/* ——— Add this to the bottom of public/styles.css ——— */
+
+/* ——— Slideshow (photos and videos, nothing cropped) ——— */
+.slideshow-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  background: #2b2118;
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+/* contain = the whole picture or video fits inside the frame, whatever its shape */
+.slideshow-media {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slideshow-placeholder {
+  color: #d9cfc4;
+  font-size: 0.85rem;
+}
+
+.slideshow-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0 0 0.15rem;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slideshow-arrow:hover { background: rgba(0, 0, 0, 0.75); }
+.slideshow-previous { left: 0.4rem; }
+.slideshow-next { right: 0.4rem; }
+
+.slideshow-caption {
+  min-height: 1.2em;
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #7a6652;
+  text-align: center;
+}
+
+.slideshow-count {
+  margin: 0.15rem 0 0;
+  font-size: 0.7rem;
+  color: #a89070;
+  text-align: center;
+}
+/* ——— Add this to the bottom of public/styles.css ——— */
+
+/* ——— Awards page ——— */
+
+/* All the awards flow down as many columns as fit: 4 on a wide screen, 1 on a phone */
+.awards-wall {
+  column-width: 16rem;
+  column-gap: 1rem;
+}
+
+.award-tile {
+  break-inside: avoid;
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  background: #faf3e4;
+  border: 1px solid #e0d0b8;
+  border-top: 3px solid #c9a96e;
+  border-radius: 0.375rem;
+}
+
+/* featured awards: bolder gold edge and a touch of warmth */
+.award-tile-featured {
+  border-top: 5px solid #8B6914;
+  background: linear-gradient(135deg, #f0e8d8 0%, #faf3e4 100%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+.award-tile-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: #5a3e1b;
+}
+
+.award-tile-description {
+  margin: 0 0 0.6rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #7a6652;
+}
+
+/* recipients: little name tags side by side instead of a tall list */
+.award-tile-winners {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.award-chip {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: #5a3e1b;
+  background: #f0e8d8;
+  border: 1px solid #d9c49a;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+
+/* the count at the bottom of the introduction */
+.awards-count {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #c9a96e;
+}
+
+.awards-count-number {
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: #8B6914;
+}
+
+.awards-count-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7a6652;
+}
+
+/* ——— Add this to the bottom of public/styles.css ——— */
+
+/* An advert sitting among the awards: keeps it in one piece, like an award tile */
+.awards-wall-ad {
+  break-inside: avoid;
+  margin: 0 0 1rem;
+}
+
+/* ——— Add this to the bottom of public/styles.css ——— */
+
+/* ——— Framed slideshows, like the big pictures on a gallery wall ——— */
+.gallery-frame {
+  margin: 0;
+  padding: 1rem 1rem 0.9rem;
+  background: #f3ecdf;                       /* the pale mat */
+  border: 6px solid #231a12;                 /* the dark frame */
+  border-radius: 2px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18), inset 0 0 0 1px #d9cdb5;
+}
+
+.gallery-title {
+  margin: 0 0 0.75rem;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #5a3e1b;
+}
+
+/* inside a frame the picture window is square, as in the wall of frames */
+.gallery-frame .slideshow-frame {
+  aspect-ratio: 1 / 1;
+  border: 1px solid #cdbfa5;
+}
+
+/* on tablets and phones the frames stack, so keep each one a sensible size and centred */
+@media (max-width: 991.98px) {
+  .gallery-frame {
+    align-self: center;
+    width: 100%;
+    max-width: 26rem;
+  }
+}
