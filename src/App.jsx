@@ -8,7 +8,7 @@ import Editorial from "./Pages/Editorial";
 import Highlights from "./Pages/Highlights";
 import SpinOffs from "./Pages/SpinOffs";
 import LifeStyle from "./Pages/LifeStyle";
-import News from "./Pages/News";
+import Tributes from "./Pages/Tributes";
 import Awards from "./Pages/Awards";
 import GlobalFootprints from './Pages/GlobalFootprints';
 
@@ -21,7 +21,7 @@ function App() {
         if (currentPage === "Highlights") return <Highlights />;
         if (currentPage === "SpinOffs") return <SpinOffs />;
         if (currentPage === "LifeStyle") return <LifeStyle />;
-        if (currentPage === "News") return <News />;
+        if (currentPage === "Tributes") return <Tributes />;
         if (currentPage === "Awards") return <Awards />;
         if (currentPage === 'GlobalFootprints') return <GlobalFootprints currentPage={ currentPage }/>;
     }

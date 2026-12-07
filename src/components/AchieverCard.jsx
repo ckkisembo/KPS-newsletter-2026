@@ -1,9 +1,9 @@
-function AchieverCard({ name, photo, caption }) {
+/*function AchieverCard({ name, photo, caption }) {
   return (
     <div className="panel panel-warm">
 
-      {/* Photo */}
-      {photo ? (
+      { Photo }
+      /*{photo ? (
         <>
           <img
             src={photo}
@@ -29,10 +29,10 @@ function AchieverCard({ name, photo, caption }) {
         >
           [ photo ]
         </div>
-      )}
+      )}*/
 
-      {/* Name */}
-      <p
+    {/* Name */}
+      /*<p
         className="mb-1"
         style={{
           fontFamily: 'Playfair Display, serif',
@@ -42,10 +42,10 @@ function AchieverCard({ name, photo, caption }) {
         }}
       >
         {name}
-      </p>
+      </p>*/
 
       {/* Caption */}
-      <p
+      /*<p
         className="mb-0"
         style={{
           fontSize: '0.8rem',
@@ -54,10 +54,10 @@ function AchieverCard({ name, photo, caption }) {
         }}
       >
         {caption}
-      </p>
+      </p>*/
 
-    </div>
-  );
-}
+    /*</div>
+  /*);*/
+/*}
 
-export default AchieverCard;
+/*export default AchieverCard;*/

@@ -4,7 +4,7 @@ import { img } from '../utils/imagePath';
 export const author = {
   name: 'Barbara Baguma Mugadu',
   column: 'BKBMusings@50',
-  email: 'bkbaguma@gmail.com',
+  //email: 'bkbaguma@gmail.com',
   photo: img('/images/lifestyle/barbara.png'),
 };
 

@@ -1,8 +1,8 @@
 const contents = [
-  { id: 'Highlights',  label: 'Highlights',  desc: 'School Project, notable mentions, moments & milestones' },
-  { id: 'SpinOffs',     label: 'SpinOffs',     desc: 'What the different subgroups have been up to' },
+  { id: 'Highlights',  label: 'Highlights',  desc: "Ian Update, call to keep supporting our school, a personal story on giving back, how far we've come since reconnecting" },
+  { id: 'SpinOffs',     label: 'SpinOffs',     desc: 'What we have all been up to e.g. the sub-groups and the mini get-togethers' },
   { id: 'LifeStyle',   label: 'LifeStyle',   desc: 'How best to live our lives after 50' },
-  { id: 'News',        label: 'News',        desc: 'Update on how we are faring' },
+  { id: 'Tributes', label: 'Tributes', desc: 'Remembering those we have lost' },
   { id: 'Awards', label: 'Awards', desc: 'The scoreboard on how you all behaved this past year' },
   { id: 'GlobalFootprints', label: 'Global Footprints', desc: 'Where in the world are we?' },
 ];

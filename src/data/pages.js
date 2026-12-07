@@ -3,8 +3,7 @@ const pages = [
     {id: "Editorial", label: "Editorial"},
     {id: "Highlights", label: "Highlights"},
     {id: "SpinOffs", label: "SpinOffs"},
-    {id: "LifeStyle", label: "LifeStyle"},
-    {id: "News", label: "News"},
+    {id: "Tributes", label: "Tributes" },
     {id: "Awards", label: "Awards"},
     {id: "GlobalFootprints", label: "Global Footprints"}, 
 ];

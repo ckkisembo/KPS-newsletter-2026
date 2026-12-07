@@ -1,6 +1,18 @@
-import React from "react";
+import SidebarArticle from '../components/SidebarArticle';
+import GalleryFrame from '../components/GalleryFrame';
 import Advert from '../components/Advert';
-import { img } from '../utils/imagePath';
+
+import {
+  nextChapter, homeStory, galleries,
+  adsAfterNextChapter, adsAfterSlideshows, adsAfterHome,
+} from '../data/spinoffsContent';
+
+// Shows every advert in one of the lists from spinoffsContent.js
+function AdList(props) {
+  return props.ads.map((ad, index) => (
+    <Advert key={index} src={ad.src} mediaType={ad.mediaType} />
+  ));
+}
 
 function SpinOffs() {
   return (
@@ -11,161 +23,33 @@ function SpinOffs() {
         <div className="col-12">
           <h2 className="page-heading">SpinOffs</h2>
           <p className="page-subheading">
-            What we have been up to in the subgroups — Tours & Travel, business
-            networks, the ladies group and our book club, Next Chapter.
+            What the different subgroups have been up to.
           </p>
         </div>
       </div>
 
-      {/* ——— FOUR COLUMN LAYOUT ——— */}
-      <div className="row g-3">
+      {/* ——— THREE COLUMNS: an article on each side, framed slideshows down the middle ———
+          Each column is only as tall as its own content, and on a phone they stack in this order. */}
+      <div className="row g-4">
 
-        {/* ——— COL 1: Heading/Opening + Next Chapter ——— */}
-        <div className="col-12 col-md-3 d-flex flex-column gap-3">
-
-          {/* Opening paragraph */}
-          <div className="panel panel-light">
-            <h5 className="panel-title">SpinOffs</h5>
-            <p className="panel-text">
-              [ opening paragraph introducing this section —
-              what are the spinoffs, their relevance to the group or lack thereof, 
-              and what readers will find here. ]
-            </p>
-          </div>
-
-          {/* Next Chapter — standalone article */}
-          <div className="panel panel-warm flex-grow-1">
-            <h5 className="panel-title">Next Chapter (Pseudo Book Club)</h5>
-            <p
-              className="panel-text fst-italic"
-              style={{ fontSize: '0.8rem' }}
-            >
-              [ by Titus / Liz ]
-            </p>
-            <p className="panel-text">
-              [ The books we have read/ planned to read, and the takeaway ]
-            </p>
-            <p className="panel-text">
-              [ Martha: quizzes ]
-            </p>
-            <p className="panel-text">
-              [ Lilian: social media break ]
-            </p>
-            <p className="panel-text">
-              [ Charles: Calvin ]
-            </p>
-            <p className="editor-note">
-              [ other contributions by Brian / Stephen / Ismail ]
-            </p>
-          </div>
-
+        {/* ——— LEFT: the book club ——— */}
+        <div className="col-12 col-lg-4 d-flex flex-column gap-3 align-self-start">
+          <SidebarArticle article={nextChapter} />
+          <AdList ads={adsAfterNextChapter} />
         </div>
 
-        {/* ——— COL 2: Alumni Tours & Travel + Advert ——— */}
-        <div className="col-12 col-md-3 d-flex flex-column gap-3">
-
-          {/* Alumni Tours & Travel*/}
-          <div className="panel panel-light flex-grow-1">
-            <h5 className="panel-title">Alumni Tours & Travel</h5>
-            <p
-              className="panel-text fst-italic"
-              style={{ fontSize: '0.8rem' }}
-            >
-                Focus on Alumni's Global footprint
-                by Derek/Lilian
-            </p>
-            <p className="panel-text">
-              [ opening paragraph on the Alumni Global Presence ]
-            </p>
-            <p className="panel-text">
-              [ second paragraph — where they are and their interactions ]
-            </p>
-            <p className="panel-text">
-              [ third paragraph — how members can get involved
-              or find out more. ]
-            </p>
-            <p className="panel-text">
-              [ fourth paragraph. ]
-            </p>
-            <p className="editor-note">
-              [ awaiting input from Derek and Lilian ]
-            </p>
-          </div>
-
-          {/* Advert — image based */}
-          <Advert src={img("/images/spinoffs/mararead.jpg")} path="/images/spinoffs/mararead.jpg" />
+        {/* ——— MIDDLE: three framed slideshows, like the big pictures on a gallery wall ——— */}
+        <div className="col-12 col-lg-4 d-flex flex-column gap-3 align-self-start">
+          {galleries.map(gallery => (
+            <GalleryFrame key={gallery.title} title={gallery.title} slides={gallery.slides} />
+          ))}
+          <AdList ads={adsAfterSlideshows} />
         </div>
 
-        {/* ——— COL 3: Advert + Ladies by Carol km ——— */}
-        <div className="col-12 col-md-3 d-flex flex-column gap-3">
-
-          {/* Advert — image based */}
-          <Advert src={img("/images/spinoffs/ishaaziad.jpg")} path="/images/spinoffs/ishaaziad.jpg" />
-
-          {/* Ladies — by Carol km */}
-          <div className="panel panel-light flex-grow-1">
-            <h5 className="panel-title">Ladies</h5>
-            <p
-              className="panel-text fst-italic"
-              style={{ fontSize: '0.8rem' }}
-            >
-              by Carol km
-            </p>
-            <p className="panel-text">
-              [ opening paragraph on the Ladies group —
-              what they have been up to. ]
-            </p>
-            <p className="panel-text">
-              [ second paragraph — activities, gatherings,
-              or highlights from the Ladies group this year. ]
-            </p>
-            <p className="panel-text">
-              [ third paragraph. ]
-            </p>
-            <p className="panel-text">
-              [ closing paragraph. ]
-            </p>
-            <p className="editor-note">
-              [ awaiting input from Carol km ]
-            </p>
-          </div>
-
-        </div>
-
-        {/* ——— COL 4: Alumni Business Network / Insurance ——— */}
-        <div className="col-12 col-md-3">
-          <div className="panel panel-warm h-100">
-            <h5 className="panel-title">Alumni Business Network</h5>
-            <p
-              className="panel-text fst-italic"
-              style={{ fontSize: '0.8rem', color: '#8B6914' }}
-            >
-              Focus on Insurance — by Nathan
-            </p>
-
-            <p className="panel-text">
-              [ opening paragraph on why insurance  ]
-            </p>
-            <p className="panel-text">
-              [ second paragraph — focus on insurance.
-              What products or services are being offered,
-              and how alumni can benefit. ]
-            </p>
-            <p className="panel-text">
-              [ third paragraph — how to get in touch
-              or find out more. ]
-            </p>
-            <p className="panel-text">
-              [ fourth paragraph — any other business
-              network updates or upcoming events. ]
-            </p>
-            <p className="panel-text">
-              [ closing paragraph. ]
-            </p>
-            <p className="editor-note">
-              [ awaiting input from Nathan ]
-            </p>
-          </div>
+        {/* ——— RIGHT: Home, where is home? and the advert ——— */}
+        <div className="col-12 col-lg-4 d-flex flex-column gap-3 align-self-start">
+          <SidebarArticle article={homeStory} />
+          <AdList ads={adsAfterHome} />
         </div>
 
       </div>
