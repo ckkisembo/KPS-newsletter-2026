@@ -29,12 +29,7 @@ function Highlights() {
           </p>
         </div>
       </div>
-
-      {/* ——— THREE COLUMNS ———
-          On phones the order is: the Rotary story, then the right column (so the reminder
-          follows the stories), then the left column.
-          Each column is only as tall as its own content, so spare room beside a long story
-          is plain page background rather than an empty box. */}
+      
       <div className="row g-4">
 
         {/* ——— LEFT: Ian Update, class visit slideshow, Shout Outs, advert ——— */}

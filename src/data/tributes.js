@@ -74,25 +74,12 @@ export const sportsDay = {
   title: 'A Sports Day I Remember',
   byline: "Titus Bitebekezi",
   paragraphs: [
-    // Kept exactly as submitted. Possible typos to confirm with the author:
-    //   "a5 the same time" (at?), "as won" (as he won?), and Akibua / Akiibua (two spellings).
-    "My father came for a sports day around P4 or maybe P5. There was this parents-teacher race that day. The one where John Akibua effortlessly came 1st. My dad came 2nd and Makeeri (the fastest teacher) came 3rd. I remember feeling very proud of him and a5 the same time impressed about how Akiibua was almost smiling as won while the 2nd and 3rd had clearly exerted themselves to max.",
+    
+    "My father came for a sports day around P4 or maybe P5. There was this parents-teacher race that day. The one where John Akiibua effortlessly came 1st. My dad came 2nd and Makeeri (the fastest teacher) came 3rd. I remember feeling very proud of him and at the same time impressed about how Akiibua was almost smiling as he won while the 2nd and 3rd had clearly exerted themselves to max.",
   ],
 };
 
-// ——— Ian Update (kept on this page, set apart from the tributes by the adverts) ———
-// export const ianUpdate = {
-//   kicker: 'Alumni Update',
-//   title: 'Ian Update',
-//   paragraphs: [
-//     '[ Editor: opening paragraph of Ian’s update. What has Ian been up to this year? ]',
-//     '[ Editor: second paragraph. ]',
-//     '[ Editor: third paragraph. ]',
-//     '[ Editor: fourth paragraph. ]',
-//   ],
-// };
 
-// ——— The adverts that separate the tributes from Ian Update ———
 export const adverts = [
   { src: img('/images/news/bbbakery.mp4'), mediaType: 'video' },
   { src: img('/images/news/sonnyad.jpg') },

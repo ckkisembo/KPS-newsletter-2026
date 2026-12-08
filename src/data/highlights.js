@@ -99,6 +99,7 @@ export const shoutOuts = [
   { name: ' Elizabeth Hunt ', note: ' For hollering out everyone on their birthday ' },
   { name: ' Martha Ngabirano ', note: ' For opening Ishaazi doors to us ' },
   { name: ' Nathan Wasolo ', note: ' For his attempts to get us better prepared for the unpleasant unexpected ' },
+  { name: ' Caroline Kisembo ', note: ' For putting the magazine together ' },
 ];
 
 // ——— The adverts (right of the page). To add one, put the file in public/images/news/ and add a line. ———

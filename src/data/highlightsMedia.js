@@ -10,11 +10,11 @@ import { img } from '../utils/imagePath';
 // Photos and videos can be any shape: nothing is cropped.
 // Keep each video short, and as an .mp4 (about 10 MB or less) so the page stays quick.
 export const visitSlides = [
-  { src: img('/images/highlights/visiting_ian/visiting_ian_1'), caption: ' Scramble to fit in photo frame ' },
-  { src: img('/images/highlights/visiting_ian/visiting_ian_2'), caption: ' Group Photo ' },
-  { src: img('/images/highlights/visiting_ian/visiting_ian_3'), caption: ' Ian & Anthony ' },
-  { src: img('/images/highlights/visiting_ian/visiting_ian_4'), caption: ' Snacking with Ian ' },
-  { src: img('/images/highlights/visiting_ian/visiting_ian_5'), caption: ' singing the Kitante Anthem with Ian ' },
+  { src: img('/images/highlights/visiting_ian/visiting_ian_1.jpg'), caption: ' Scramble to fit in photo frame ' },
+  { src: img('/images/highlights/visiting_ian/visiting_ian_2.jpg'), caption: ' Group Photo ' },
+  { src: img('/images/highlights/visiting_ian/visiting_ian_3.jpg'), caption: ' Ian & Anthony ' },
+  { src: img('/images/highlights/visiting_ian/visiting_ian_4.jpg'), caption: ' Snacking with Ian ' },
+  { type: 'video', src: img('/images/highlights/visiting_ian/visiting_ian_5.mp4'), mediaType: 'video', caption: ' singing the Kitante Anthem with Ian ' },
   // Real examples (remove the // in front and delete the matching placeholder above):
   // { type: 'image', src: img('/images/highlights/visit1.jpg'), caption: 'Arriving at Ian’s home' },
   // { type: 'video', src: img('/images/highlights/visit_clip1.mp4'), caption: 'A short clip from the visit' },
