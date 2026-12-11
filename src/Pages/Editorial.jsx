@@ -105,7 +105,7 @@ function Editorial(props) {
                 <li
                   key={item.id}
                   className="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
-                  onClick={() => props.onNavigate(item.id)}
+                  onClick={() => { props.onNavigate(item.id); }}
                   style={{ cursor: 'pointer' }}
                 >
                   <div>

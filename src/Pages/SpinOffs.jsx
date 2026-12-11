@@ -23,7 +23,7 @@ function SpinOffs() {
         <div className="col-12">
           <h2 className="page-heading">SpinOffs</h2>
           <p className="page-subheading">
-            What the different subgroups have been up to.
+            What we have all been upto in our subgroups and as a collective.
           </p>
         </div>
       </div>

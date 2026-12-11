@@ -33,6 +33,6 @@ export const adsAfterReminder = [ ];
 
 // Left column, under Shout Outs
 export const adsAfterShoutOuts = [
-  { src: img('/images/highlights/sonnyad.jpg') },
-  { src: img('/images/highlights/bbbakery.mp4'), mediaType: 'video' },
+  { src: img('/images/highlights/kembabazi.jpg') },
+  { src: img('/images/highlights/sonnyad.jpg') },  
 ];

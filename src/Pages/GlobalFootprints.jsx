@@ -97,22 +97,25 @@ export default function GlobalFootprints({ currentPage }) {
     const url = `${SHEET_URL}?cache=${Date.now()}`;
     fetch(url, { method: 'GET', redirect: 'follow' })
       .then(r => r.json())
-      .then(rows => {
-        if (!Array.isArray(rows)) { setLoading(false); return; }
+      .then(json => {
+        console.log("Sheet response:", json);
+        const rows = Array.isArray(json) ? json : (json.rows || json.data || []);        
+      //.then(rows => {
+        //if (!Array.isArray(rows)) { setLoading(false); return; }
         const data = {};
         rows.forEach(row => {
-          if (!row.country || !row.name) return;
-          if (!data[row.country]) data[row.country] = [];
-          if (!data[row.country].includes(row.name)) {
-            data[row.country].push(row.name);
-          }
+          const country = String(row.country ?? row.Country ?? '').trim();
+          const name = String(row.name ?? row.Name ?? '').trim();
+          if (!country || !name) return;
+          if (!data[country]) data[country] = [];
+          if (!data[country].includes(name)) data[country].push(name);
         });
         setAlumniData(data);
         const total = Object.values(data).reduce((s, a) => s + a.length, 0);
         setStats({ countries: Object.keys(data).length, total });
         setLoading(false);
       })
-      .catch(() => setLoading(false));
+      .catch(() => { setLoading(false); }); 
   }, []);
 
   // ——— Load on mount ———
@@ -255,7 +258,7 @@ export default function GlobalFootprints({ currentPage }) {
         <div className="col-12">
           <h2 className="page-heading">Global Footprints</h2>
           <p className="page-subheading">
-            Where in the world are we? — KPS Class of '80-86 across the globe.
+            Where in the world are we? — KPS Class of '80-86 across the globe. The idea was mooted by Derek, and we tried to implement; Have fun with the interactive map.
           </p>
         </div>
       </div>

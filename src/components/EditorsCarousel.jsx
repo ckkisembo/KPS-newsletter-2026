@@ -1,6 +1,21 @@
+import { useEffect, useRef, useState } from "react";
+import { Carousel } from "bootstrap";
+
 function EditorsCarousel(props) {
+  const ref = useRef(null);
+  const [start] = useState(() => 
+    Math.floor(Math.random() * props.editors.length)
+  );
+
+  useEffect (() => {
+    const instance = Carousel.getOrCreateInstance(ref.current, { interval: 3000});
+    instance.cycle(); // start auto-advancing
+    return () => instance.dispose();
+  }, []);
+
   return (
     <div
+      ref={ref}
       id="editorsCarousel"
       className="carousel slide"
       data-bs-ride="carousel"
@@ -9,7 +24,7 @@ function EditorsCarousel(props) {
         {props.editors.map((editor, index) => (
           <div
             key={editor.id}
-            className={`carousel-item ${index === 0 ? 'active' : ''}`}
+            className={`carousel-item ${index === start ? 'active' : ''}`}
           >
             
             {/* When you have real photos, replace this div with: */}

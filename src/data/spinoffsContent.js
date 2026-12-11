@@ -14,12 +14,12 @@ export const nextChapter = {
   title: "The Next Chapter Book Club",
   subtitle: "Where Intellectualism meets Mischief!",
   byline: "Carol Kibukamusoke",
-  paragraphs: [
-    "There are too many clever people on this group! Many a time they are saying things some of us do not understand. But we pretend to and end up making our brains cry😁 As clever as this group is, they are certainly not short of mischief! The torturous expansion of our vocabulary has us twisting our tongues (and heads) in abnormal ways: absquatulate, bitchuation, agnosthesia, sapidory, exhausterwhemulated, quiddling, opacarophile, Supercaligrafilisticexpalidocious🥸 Whether these words have improved our command of English or simply given us new ways to confuse one another is still a matter for debate. But one thing is certain: nobody can accuse us of not continuing our education long after KPS!",
-    "Then there is this elite group that has a (not so) small obsession with Ken Follett… discussing his books in very enthusiastic ways that make you want to quickly get over your mini-phobia for serious sounding authors. Martha N, Lillian, Liz, stand up for recognition. The very British Liz has been championing the wonderfully witty poems of Brian Bilston. Those ones have us scrambling to catch a phrase we understand and make us wonder whether we should have paid more attention to Junior English Composition and Grammar by J. Bright. Or cheat ko with Google. Or simply pretend we know what we should be laughing about! Because even in our un-understanding, they are funny😄",
-    "We also took a moment to mourn the passing of Jeffrey Archer, whose stories and literary presence have entertained readers for decades. His departure reminded us that even our favourite storytellers are not around forever. But their books are. Oba do our children read them?",
-    "We also have games, puzzles and brain teasers that keep the grey cells (under the grey hair) alive, testing our memory, logic and occasionally our patience. Biggest culprits : Caroline Kisembo and Martha N. Lillian Ddungu is the brave one who says “mutulekeemu” when things get hard. And Titus with his hilarious one-liners! And just when things threaten to become too serious, the naughty Calvin comic strip arrives to restore a healthy dose of childish humour and remind us that growing older does not necessarily mean growing up! Thank you, Charles Kazuka aka CK!",
-    "The Next Chapter has become quite the delightful little corner of our KPS ’86 community. We learn, laugh, debate, tease and occasionally show off. And there’s always space for more members.",
+  paragraphs: [    
+    "There are too many clever people on this group! Who say things that make our brains cry! 😁 Our vocabulary has been abnormally stretched with words like absquatulate, bitchuation, agnosthesia, sapidory, exhausterwhemulated, quiddling, opacarophile, Supercaligrafilisticexpalidocious... Whether these improve our English or simply confuse us further is debatable. But one thing is certain: we are still learning long after KPS!",
+    "Then there are the Ken Follett enthusiasts - Martha N, Lilian and Liz - whose passionate book discussions might just cure our phobia for serious sounding authors. Our very British Liz keeps us entertained with Brian Bilston witty poems, which make us wonder whether we should revise J. Bright's Junior English Composition and Grammar, consult ko Google or simply pretend we know what we should be laughing about. 😅 Brian, our local author excerpt master, has us asking for more." ,
+    "This year, we took a moment to remember Jeffrey Archer, whose books we loved borrowing. While his stories live on, I wonder if our children read them?🤔",
+    "Games, puzzles and brain teasers that keep the gray cells alive. Chief culprits: Caroline Kisembo and Martha N. Lillian Ddungu bravely declares “mutulekeemu” when things get too difficult and Titus, Nathan and Ismail escort with their clever one-liners! And just when things get too serious, CK falls in with the naughty Calvin comic strip. k you, Charles Kazuka aka CK!",
+    "The Next Chapter has become a delightful corner of our KPS ’86 community: a place to learn, laugh, and occasionally show off. And there’s always space for more members.",
   ],
 };
 
@@ -46,47 +46,44 @@ export const galleries = [
   {
     title: 'Mini Reunions & Random Meetups',
     slides: [
-      { type: 'image', src: img('/images/spinoffs/reunion/bse_why_not.png'), caption: '' },
-      { type: 'image', src: img('/images/spinoffs/reunion/coffeefriends.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/galivanting.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/hanging_out.png'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/ishaazi_meetups.png'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/laughterdoethgood.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/outnabout.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/smileforcam.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/togetheragain.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/whenweall.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/golfers/golfers_meet.png'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/togetheragain_2.jpg'), caption: ' caption ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/chance_meetups.png'), caption: '[ caption ]' },
-      { type: 'image', src: img('/images/spinoffs/reunion/annet_barbs.jpg'), caption: '[ caption ]' },
-      { type: 'image', src: img('/images/spinoffs/reunion/outnabout_2.jpg'), caption: '[ caption ]' }
+      { type: 'image', src: img('/images/spinoffs/reunion/bse_why_not.png'), caption: 'Barbzy, Patrick, Patricia, Mark R and Paul Muto totally color coordinated' },
+      { type: 'image', src: img('/images/spinoffs/reunion/coffeefriends.jpg'), caption: ' Head Gal, Head Boy n the coffee guy  ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/galivanting.jpg'), caption: ' So proper: Annette, Barbzy, Birungi ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/hanging_out.png'), caption: ' Mu Kikadde @Old Timerz ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/ishaazi_meetups.png'), caption: ' Ishaaz -ing with Jess, Titus, Nathan, Mark R, Humphrey, Martha N... and a blackboard... ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/laughterdoethgood.jpg'), caption: ' laughter doeth good... ' },      
+      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' Peter aka Highlife. So random! ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/smileforcam.jpg'), caption: ' On the house ? ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/togetheragain.jpg'), caption: ' Dr. Albert, Martha N, Norah, Paula, Anita, Martha MK, Jess, Titus ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/whenweall.jpg'), caption: ' Dr. Albert alinakyatugamba ' },
+      { type: 'image', src: img('/images/spinoffs/golfers/golfers_meet.png'), caption: ' The golfers on and off the green ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/togetheragain_2.jpg'), caption: ' Ishaazi steps ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/chance_meetups.png'), caption: ' At the airport, in the supermarket, on the street, you will find the KPS Alum ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/annet_barbs.jpg'), caption: ' Friends are friends forever... ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/outnabout_2.jpg'), caption: ' The three musketeers ? ' }
     ],
   },
   {
     title: 'Ladies’ Get-Togethers',
     slides: [
-      { src: img('/images/spinoffs/ladies/catchingup.png'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/birthday/ann.jpg'), caption: '[ caption ]' },      
-      { src: img('/images/spinoffs/ladies/zumba_queens.png'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/birthday/birthdaythings.jpg'), caption: '[ caption ]' },
+      { src: img('/images/spinoffs/ladies/catchingup.png'), caption: ' Saturday Brunch ' },
+      { src: img('/images/spinoffs/birthday/ann.jpg'), caption: ' Ann decked in Blue ' },      
+      { src: img('/images/spinoffs/ladies/zumba_queens.png'), caption: ' Zumba queens ' },
+      { src: img('/images/spinoffs/birthday/birthdaythings.jpg'), caption: ' Mummy Norah ' },
     ],
   },
   {
     title: 'Life in the Diaspora',
     slides: [
-      { src: img('/images/spinoffs/diaspora/lilian_2.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/diaspora_1.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/lilian_at_work.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/diaspora.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/diaspora_3.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/milestones_2.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/milestones.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/lilian_out_about.jpg'), caption: '[ caption ]' },
-      { type: 'video', src: img('/images/spinoffs/diaspora/jessica_son_dance.mp4'), mediaType: 'video', caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/petero.jpg'), caption: '[ caption ]' },
-      { src: img('/images/spinoffs/diaspora/whobedis.jpg'), caption: '[ caption ]' },
+      { src: img('/images/spinoffs/diaspora/lilian_2.jpg'), caption: ' Road testing the .... ' },
+      { src: img('/images/spinoffs/diaspora/diaspora_1.jpg'), caption: ' Bubbles, beer and mocktails in Sunny Dijon ' },      
+      { src: img('/images/spinoffs/diaspora/diaspora_3.jpg'), caption: ' Annual Million women rise March Highlighting violence against women by men ' },
+      { src: img('/images/spinoffs/diaspora/milestones_2.jpg'), caption: " Charles' daughter hit a major milestone " },
+      { src: img('/images/spinoffs/diaspora/milestones.jpg'), caption: ' Youngest Nsereko Hunt -  first day at Secondary School ' },
+      { src: img('/images/spinoffs/diaspora/lilian_out_about.jpg'), caption: ' On the road with Lilian ' },
+      { type: 'video', src: img('/images/spinoffs/diaspora/jessica_son_dance.mp4'), mediaType: 'video', caption: " Mother & Son Dance " },
+      { src: img('/images/spinoffs/diaspora/petero.jpg'), caption: '  ' },
+      { src: img('/images/spinoffs/diaspora/whobedis.jpg'), caption: ' ??? ' },
     ],
   },
 ];
@@ -103,4 +100,6 @@ export const adsAfterHome = [
 export const adsAfterSlideshows = [];
 
 // Left column, under the book club article
-export const adsAfterNextChapter = [];
+export const adsAfterNextChapter = [
+  { src: img('/images/spinoffs/kreatly.jpg') },
+];

@@ -1,3 +1,4 @@
+import ClassifiedAd from '../components/ClassifiedAd';
 import FeatureArticle from '../components/FeatureArticle';
 import SidebarArticle from '../components/SidebarArticle';
 import SupportCallout from '../components/SupportCallout';
@@ -59,6 +60,11 @@ function Highlights() {
               </div>
             ))}
           </div>
+
+          <ClassifiedAd 
+            name="Janet"
+            audioSrc={`${import.meta.env.BASE_URL}jan_ntwa.mp3`}
+          />
 
           <AdList ads={adsAfterShoutOuts} />
 

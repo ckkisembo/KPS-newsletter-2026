@@ -1,4 +1,5 @@
 import React from 'react';
+import Advert from '../components/Advert.jsx';
 import FeatureArticle from '../components/FeatureArticle.jsx';
 import ArticleTabs from '../components/ArticleTabs';
 import Spotlight from '../components/Spotlight';
@@ -30,15 +31,15 @@ function LifeStyle() {
       </div>        
 
       {/* ——— BOTTOM SECTION ——— */}
-      <div className="row g-3">
-        <div className="col-12 col-lg-6">
-          <ArticleTabs articles={articles} author={author} />
-        </div>
+      <div className="row g-3">        
         <div className="col-12 col-lg-3">
           <SpotlightPhotos data={spotlight} />
         </div>
         <div className="col-12 col-lg-3">
-          <Spotlight data={spotlight} />
+          <Spotlight data={spotlight} />          
+        </div>        
+        <div className="col-12 col-lg-6">
+          <ArticleTabs articles={articles} author={author} />
         </div>
       </div>
     </div>

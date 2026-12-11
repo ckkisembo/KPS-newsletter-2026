@@ -17,6 +17,7 @@ export const sideAds = [
 // To move an advert, change its number. To add one, put the file in public/images/awards/
 // and add a line. Several adverts can't share the same number.
 export const wallAds = [
-  { after: 9,  src: img('/images/awards/komaad.jpg') },     // Kellyz Touch
+  { after: 9,  src: img('/images/awards/bbbakery.mp4'), mediaType: 'video' }, 
+  { after: 16,  src: img('/images/awards/komaad.jpg') },    // Kellyz Touch
   { after: 22, src: img('/images/awards/norahad.jpeg') },   // Al-Wein Travels
 ];

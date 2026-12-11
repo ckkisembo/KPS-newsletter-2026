@@ -155,7 +155,7 @@ export const slideshowAwards = [
     id: 117,
     title: " Chief Carer / Silent Guardians award (Liz's personal favourite) ",
     description: " for checking on people, remembering small things, and notice when anyone needs support. ",
-    recipients: [' Sam ', ' Norah ', ' Jessica ', ' Carol KM ', ' Simon '],
+    recipients: [' Sam ', ' Norah ', ' Jessica ', ' Carol KM '],
   },
   {
     id: 118,
@@ -199,5 +199,10 @@ export const slideshowAwards = [
     description: ' Finally, a new award / last minute addition - For being the last in and first out of the Magazine Shenanigans’ ',
     recipients: [' Robert 😊 '],
   },
-  
+  {
+    id: 125,
+    title: ' Best comeback of 2027 Award ',
+    description: ' With a full blown political debate helped along by the usual suspects. ',
+    recipients: [' Derek (aka Delboy)', 'Nicholas '], 
+  },
 ]; 

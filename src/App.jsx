@@ -17,7 +17,7 @@ function App() {
     const [currentPage, setCurrentPage] = useState("Editorial");
 
     function renderPage() {
-        if (currentPage === "Editorial") return <Editorial />;
+        if (currentPage === "Editorial") return <Editorial onNavigate={setCurrentPage}/>;
         if (currentPage === "Highlights") return <Highlights />;
         if (currentPage === "SpinOffs") return <SpinOffs />;
         if (currentPage === "LifeStyle") return <LifeStyle />;
