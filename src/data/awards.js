@@ -119,7 +119,7 @@ export const slideshowAwards = [
     id: 111,
     title: ' The Violence Award ',
     description: ' General Disturbance ',
-    recipients: [' Nathan ', ' MarK ', ' Robert ', ' Supporting artists – Tamale aka Task and of course Barbzy '],
+    recipients: [' Nathan ', ' Mark ', ' Robert ', ' Supporting artists – Tamale aka Task and of course Barbzy '],
   },
   {
     id: 112,

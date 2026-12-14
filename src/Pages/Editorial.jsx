@@ -67,7 +67,7 @@ function Editorial(props) {
                     boxShadow: '0 2px 12px rgba(0,0,0,0.08)'
                     }}                
                 >
-                    With love and gratefulness 🙏                
+                    With love and gratitude 🙏                
                 </p> 
 
                 <p

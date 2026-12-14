@@ -6,13 +6,13 @@ export const memorialEntries = [
     id: 1,
     name: ' Francis Xavier Rwego ',
     relation: ' Father of Leonard Rwego ',
-    // note: '[ Optional short remembrance line ]',
+    note: ' rested on February 1, 2026',
   },
   {
     id: 2,
     name: ' Abwooli Elizabeth Kaijabwango ',
     relation: ' Mother of Sylvia Kaijabwango ',
-    // note: '',
+    note: 'rested on March 25, 2026',
   },
   {
     id: 3,

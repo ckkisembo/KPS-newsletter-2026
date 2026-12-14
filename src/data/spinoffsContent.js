@@ -18,7 +18,7 @@ export const nextChapter = {
     "There are too many clever people on this group! Who say things that make our brains cry! 😁 Our vocabulary has been abnormally stretched with words like absquatulate, bitchuation, agnosthesia, sapidory, exhausterwhemulated, quiddling, opacarophile, Supercaligrafilisticexpalidocious... Whether these improve our English or simply confuse us further is debatable. But one thing is certain: we are still learning long after KPS!",
     "Then there are the Ken Follett enthusiasts - Martha N, Lilian and Liz - whose passionate book discussions might just cure our phobia for serious sounding authors. Our very British Liz keeps us entertained with Brian Bilston witty poems, which make us wonder whether we should revise J. Bright's Junior English Composition and Grammar, consult ko Google or simply pretend we know what we should be laughing about. 😅 Brian, our local author excerpt master, has us asking for more." ,
     "This year, we took a moment to remember Jeffrey Archer, whose books we loved borrowing. While his stories live on, I wonder if our children read them?🤔",
-    "Games, puzzles and brain teasers that keep the gray cells alive. Chief culprits: Caroline Kisembo and Martha N. Lillian Ddungu bravely declares “mutulekeemu” when things get too difficult and Titus, Nathan and Ismail escort with their clever one-liners! And just when things get too serious, CK falls in with the naughty Calvin comic strip. k you, Charles Kazuka aka CK!",
+    "Games, puzzles and brain teasers that keep the gray cells alive. Chief culprits: Caroline Kisembo and Martha N. Lillian Ddungu bravely declares “mutulekeemu” when things get too difficult and Titus, Nathan and Ismail escort with their clever one-liners! And just when things get too serious, CK falls in with the naughty Calvin comic strip. Thank you, Charles Kazuka aka CK!",
     "The Next Chapter has become a delightful corner of our KPS ’86 community: a place to learn, laugh, and occasionally show off. And there’s always space for more members.",
   ],
 };
@@ -52,7 +52,7 @@ export const galleries = [
       { type: 'image', src: img('/images/spinoffs/reunion/hanging_out.png'), caption: ' Mu Kikadde @Old Timerz ' },
       { type: 'image', src: img('/images/spinoffs/reunion/ishaazi_meetups.png'), caption: ' Ishaaz -ing with Jess, Titus, Nathan, Mark R, Humphrey, Martha N... and a blackboard... ' },
       { type: 'image', src: img('/images/spinoffs/reunion/laughterdoethgood.jpg'), caption: ' laughter doeth good... ' },      
-      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' Peter aka Highlife. So random! ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' Peter aka Highlevel. So random! ' },
       { type: 'image', src: img('/images/spinoffs/reunion/smileforcam.jpg'), caption: ' On the house ? ' },
       { type: 'image', src: img('/images/spinoffs/reunion/togetheragain.jpg'), caption: ' Dr. Albert, Martha N, Norah, Paula, Anita, Martha MK, Jess, Titus ' },
       { type: 'image', src: img('/images/spinoffs/reunion/whenweall.jpg'), caption: ' Dr. Albert alinakyatugamba ' },
@@ -60,7 +60,8 @@ export const galleries = [
       { type: 'image', src: img('/images/spinoffs/reunion/togetheragain_2.jpg'), caption: ' Ishaazi steps ' },
       { type: 'image', src: img('/images/spinoffs/reunion/chance_meetups.png'), caption: ' At the airport, in the supermarket, on the street, you will find the KPS Alum ' },
       { type: 'image', src: img('/images/spinoffs/reunion/annet_barbs.jpg'), caption: ' Friends are friends forever... ' },
-      { type: 'image', src: img('/images/spinoffs/reunion/outnabout_2.jpg'), caption: ' The three musketeers ? ' }
+      { type: 'image', src: img('/images/spinoffs/reunion/outnabout_2.jpg'), caption: ' The three musketeers ? ' },
+      { src: img('/images/spinoffs/reunion/petero.jpg'), caption: 'Petero!' }, 
     ],
   },
   {
@@ -81,9 +82,7 @@ export const galleries = [
       { src: img('/images/spinoffs/diaspora/milestones_2.jpg'), caption: " Charles' daughter hit a major milestone " },
       { src: img('/images/spinoffs/diaspora/milestones.jpg'), caption: ' Youngest Nsereko Hunt -  first day at Secondary School ' },
       { src: img('/images/spinoffs/diaspora/lilian_out_about.jpg'), caption: ' On the road with Lilian ' },
-      { type: 'video', src: img('/images/spinoffs/diaspora/jessica_son_dance.mp4'), mediaType: 'video', caption: " Mother & Son Dance " },
-      { src: img('/images/spinoffs/diaspora/petero.jpg'), caption: '  ' },
-      { src: img('/images/spinoffs/diaspora/whobedis.jpg'), caption: ' ??? ' },
+      { type: 'video', src: img('/images/spinoffs/diaspora/jessica_son_dance.mp4'), mediaType: 'video', caption: " Mother & Son Dance " },           
     ],
   },
 ];
@@ -93,7 +92,7 @@ export const galleries = [
 
 // Right column, under the Home article (this is the spot that balances the three columns best)
 export const adsAfterHome = [
-  { src: img('/images/spinoffs/ishaazi_ad.jpg') },    // Ishaazi Café and Restaurant
+  { src: img('/images/spinoffs/ishaazi_ad.jpg'), label: "Martha N's Ishaazi" },    // Ishaazi Café and Restaurant
 ];
 
 // Middle column, under the three slideshows
@@ -101,5 +100,5 @@ export const adsAfterSlideshows = [];
 
 // Left column, under the book club article
 export const adsAfterNextChapter = [
-  { src: img('/images/spinoffs/kreatly.jpg') },
+  { src: img('/images/spinoffs/kreatly.jpg'), label: "Hilary's Bakery" },
 ];

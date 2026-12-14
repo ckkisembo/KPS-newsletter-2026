@@ -1,4 +1,4 @@
-function Advert({ src, path, mediaType = "image" }) {
+function Advert({ src, path, mediaType = "image", label}) {
   return (
     <div className="panel panel-warm">
       <p
@@ -11,7 +11,7 @@ function Advert({ src, path, mediaType = "image" }) {
           marginBottom: '0.5rem',
         }}
       >
-        Ad for Alumni Businesses
+        {label || 'Ad for Alumni Business'}
       </p>
 
       {src ? (
@@ -40,7 +40,7 @@ function Advert({ src, path, mediaType = "image" }) {
           ) : ( 
             /* Image advert */
             <img
-              src={src}
+              src={src}              
               alt="AD for Alumni Businesses"
               className="img-fluid rounded"
               style={{ width: '100%', objectFit: 'cover' }}

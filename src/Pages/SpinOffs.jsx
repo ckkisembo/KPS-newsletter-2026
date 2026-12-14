@@ -10,7 +10,7 @@ import {
 // Shows every advert in one of the lists from spinoffsContent.js
 function AdList(props) {
   return props.ads.map((ad, index) => (
-    <Advert key={index} src={ad.src} mediaType={ad.mediaType} />
+    <Advert key={index} src={ad.src} mediaType={ad.mediaType} label={ad.label} />
   ));
 }
 

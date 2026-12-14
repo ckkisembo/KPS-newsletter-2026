@@ -26,7 +26,11 @@ function FeatureArticle(props) {
       </div>
 
       {/* Photos, if the article has any */}
-      {article.photos && <PhotoBand photos={article.photos} />}
+      {article.photos && (
+        <div className={props.shortPhotos ? 'photos-short' : undefined}>          
+          <PhotoBand photos={article.photos} />
+        </div>
+      )}
 
       {/* The text flows into columns; the pull quote spans all of them */}
       <div className="article-body">

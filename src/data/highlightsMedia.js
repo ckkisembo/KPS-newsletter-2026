@@ -25,7 +25,7 @@ export const visitSlides = [
 
 // Right column, under Nathan's article
 export const adsAfterNathan = [
-  { src: img('/images/highlights/marare_coffee_flyer.png') },
+  { src: img('/images/highlights/marare_coffee_flyer.png'), label: "Nathan's Marare Coffee"},
 ];
 
 // Right column, under "Keep Supporting Our School"
@@ -33,6 +33,6 @@ export const adsAfterReminder = [ ];
 
 // Left column, under Shout Outs
 export const adsAfterShoutOuts = [
-  { src: img('/images/highlights/kembabazi.jpg') },
-  { src: img('/images/highlights/sonnyad.jpg') },  
+  { src: img('/images/highlights/kembabazi.jpg'), label: "Janet's Kembabazi authentic UG food" },
+  { src: img('/images/highlights/sonnyad.jpg'), label: "Sonny's Freight Solutions" },  
 ];

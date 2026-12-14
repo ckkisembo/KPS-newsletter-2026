@@ -48,7 +48,7 @@ function Awards() {
 
         <div className="col-12 col-md-6 col-lg-3 mx-auto mx-lg-0 d-flex flex-column gap-3 align-self-start">
           {sideAds.map((ad, index) => (
-            <Advert key={index} src={ad.src} mediaType={ad.mediaType} />
+            <Advert key={index} src={ad.src} mediaType={ad.mediaType} label={ad.label} />
           ))}
         </div>
 
@@ -60,7 +60,7 @@ function Awards() {
         {wallItems.map(item =>
           item.kind === 'ad' ? (
             <div key={item.key} className="awards-wall-ad">
-              <Advert src={item.ad.src} mediaType={item.ad.mediaType} />
+              <Advert src={item.ad.src} mediaType={item.ad.mediaType} label={item.ad.label} />
             </div>
           ) : (
             <AwardTile key={item.key} award={item.award} featured={item.featured} />

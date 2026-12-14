@@ -258,7 +258,7 @@ export default function GlobalFootprints({ currentPage }) {
         <div className="col-12">
           <h2 className="page-heading">Global Footprints</h2>
           <p className="page-subheading">
-            Where in the world are we? — KPS Class of '80-86 across the globe. The idea was mooted by Derek, and we tried to implement; Have fun with the interactive map.
+            Where in the world are we? — KPS Class of '80-86 across the globe. The idea was inspired by Derek, and we tried to implement; Have fun with the interactive map.
           </p>
         </div>
       </div>

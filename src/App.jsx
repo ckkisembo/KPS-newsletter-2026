@@ -7,7 +7,7 @@ import Footer from "./components/Footer";
 import Editorial from "./Pages/Editorial";
 import Highlights from "./Pages/Highlights";
 import SpinOffs from "./Pages/SpinOffs";
-import LifeStyle from "./Pages/LifeStyle";
+import Lifestyle from "./Pages/Lifestyle";
 import Tributes from "./Pages/Tributes";
 import Awards from "./Pages/Awards";
 import GlobalFootprints from './Pages/GlobalFootprints';
@@ -20,7 +20,7 @@ function App() {
         if (currentPage === "Editorial") return <Editorial onNavigate={setCurrentPage}/>;
         if (currentPage === "Highlights") return <Highlights />;
         if (currentPage === "SpinOffs") return <SpinOffs />;
-        if (currentPage === "LifeStyle") return <LifeStyle />;
+        if (currentPage === "Lifestyle") return <Lifestyle />;
         if (currentPage === "Tributes") return <Tributes />;
         if (currentPage === "Awards") return <Awards />;
         if (currentPage === 'GlobalFootprints') return <GlobalFootprints currentPage={ currentPage }/>;

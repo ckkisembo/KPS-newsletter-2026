@@ -75,12 +75,8 @@ export const sportsDay = {
   byline: "Titus Bitebekezi",
   paragraphs: [
     
-    "My father came for a sports day around P4 or maybe P5. There was this parents-teacher race that day. The one where John Akiibua effortlessly came 1st. My dad came 2nd and Makeeri (the fastest teacher) came 3rd. I remember feeling very proud of him and at the same time impressed about how Akiibua was almost smiling as he won while the 2nd and 3rd had clearly exerted themselves to max.",
+    "My father came for a sports day around P4 or maybe P5. There was this parents-teacher race that day. The one where John Akiibua effortlessly came 1st. My dad came 2nd and Makeeri (the fastest teacher) came 3rd. I remember feeling very proud of him and at the same time impressed about how Akiibua was almost smiling as he won while the 2nd and 3rd had clearly exerted themselves to the max.",
   ],
 };
 
 
-export const adverts = [
-  { src: img('/images/news/bbbakery.mp4'), mediaType: 'video' },
-  { src: img('/images/news/sonnyad.jpg') },
-];

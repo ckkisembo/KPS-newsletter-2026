@@ -12,7 +12,7 @@ import { visitSlides, adsAfterNathan, adsAfterReminder, adsAfterShoutOuts } from
 // Shows every advert in one of the lists from highlightsMedia.js
 function AdList(props) {
   return props.ads.map((ad, index) => (
-    <Advert key={index} src={ad.src} mediaType={ad.mediaType} />
+    <Advert key={index} src={ad.src} mediaType={ad.mediaType} label={ad.label} />
   ));
 }
 
@@ -25,28 +25,34 @@ function Highlights() {
         <div className="col-12">
           <h2 className="page-heading">2026 Highlights</h2>
           <p className="page-subheading">
-            A Rotary story to inspire us, a reminder of where it all began, and special
+            Ian Update, a Rotary story to inspire us, a reminder of where it all began, and special
             mention of those who went out of their way to make it all happen.
           </p>
         </div>
       </div>
-      
-      <div className="row g-4">
 
-        {/* ——— LEFT: Ian Update, class visit slideshow, Shout Outs, advert ——— */}
-        <div className="col-12 col-lg-3 order-3 order-lg-1 d-flex flex-column gap-3 align-self-start">
-
-          <div className="panel panel-warm">
+      {/* ——— TOP BANNER: Ian Update and the class visit slideshow, side by side ——— */}
+      <div className="row g-4 mb-4">
+        <div className="col-12 col-lg-7">
+          <div className="panel panel-warm h-100">
             <h5 className="panel-title">{ianUpdate.title}</h5>
             {ianUpdate.paragraphs.map((text, index) => (
               <p key={index} className="panel-text">{formatText(text)}</p>
             ))}
           </div>
-
-          <div className="panel panel-warm">
-            <h5 className="panel-title">Class Visit to Ian’s Home</h5>
+        </div>
+        <div className="col-12 col-lg-5">
+          <div className="panel panel-warm h-100">
             <Slideshow slides={visitSlides} />
           </div>
+        </div>
+      </div>
+
+      <div className="row g-4">        
+
+        {/* ——— LEFT: Shout Outs, classified ad, adverts ——— */}
+        <div className="col-12 col-lg-3 order-3 order-lg-1 d-flex flex-column gap-3 align-self-start">
+          <AdList ads={adsAfterNathan} />
 
           <div className="panel panel-warm">
             <h5 className="panel-title">✨ Shout Outs</h5>
@@ -59,28 +65,28 @@ function Highlights() {
                 <div className="shoutout-note">{item.note}</div>
               </div>
             ))}
-          </div>
+          </div>          
 
           <ClassifiedAd 
-            name="Janet"
-            audioSrc={`${import.meta.env.BASE_URL}jan_ntwa.mp3`}
+            name="Janet"            
           />
 
           <AdList ads={adsAfterShoutOuts} />
+
+          {/* The Marare ad now sits at the bottom of this column */}
+          <AdList ads={adsAfterReminder} />          
 
         </div>
 
         {/* ——— MIDDLE: the Rotary story ——— */}
         <div className="col-12 col-lg-6 order-1 order-lg-2 d-flex flex-column gap-3 align-self-start">
-          <FeatureArticle article={rotaryStory} />
+          <FeatureArticle article={rotaryStory} shortPhotos />
         </div>
 
-        {/* ——— RIGHT: Nathan's article, advert, the school reminder, advert ——— */}
+        {/* ——— RIGHT: Keep supporting our school, then Reconnecting Across Decades, advert ——— */}
         <div className="col-12 col-lg-3 order-2 order-lg-3 d-flex flex-column gap-3 align-self-start">
-          <SidebarArticle article={reconnecting} />
-          <AdList ads={adsAfterNathan} />
           <SupportCallout data={supportCallout} />
-          <AdList ads={adsAfterReminder} />
+          <SidebarArticle article={reconnecting} />          
         </div>
 
       </div>
