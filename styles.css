@@ -1033,3 +1033,13 @@ footer p {
 @media (prefers-reduced-motion: reduce) {
   .cad__wave i { transition: none; }
 }
+
+.photos-short img {
+  max-height: 400px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block; 
+  margin-inline: auto;
+}
