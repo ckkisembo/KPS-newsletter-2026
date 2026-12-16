@@ -25,8 +25,8 @@ function Highlights() {
         <div className="col-12">
           <h2 className="page-heading">2026 Highlights</h2>
           <p className="page-subheading">
-            Ian Update, a Rotary story to inspire us, a reminder of where it all began, and special
-            mention of those who went out of their way to make it all happen.
+            A visit with Ian, Anthony's Rotary story to inspire us, Nathan reminds where it all began, and special
+            mention of those who went the extra mile this year.
           </p>
         </div>
       </div>

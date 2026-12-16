@@ -85,7 +85,7 @@ export const reconnecting = {
 
 // ——— Ian Update (left of the page, where the list of highlights used to be) ———
 export const ianUpdate = {
-  title: 'Ian Update',
+  title: 'Visiting Ian',
   paragraphs: [
     ' On July 11, 2026, 16 classmates were warmly hosted by Ian and his family at their home. It was an afternoon filled with laughter, nostalgia and plenty of "remember whens". ',
     " We overstayed, but it was certainly an afternoon well spent! ",
