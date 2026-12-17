@@ -69,7 +69,6 @@ function AwardCard({ award, orientation }) {
             ))}
           </ul>
         </div>
-
       </div>
     </div>
   );

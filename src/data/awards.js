@@ -131,7 +131,7 @@ export const slideshowAwards = [
     id: 113,
     title: ' Local Energy providers Award ',
     description: ' Ba Tumbiza Sound ',
-    recipients: [' Simon ', ' Benjamin ', ' Frado '],
+    recipients: [' Simon ', ' Benjamin ', ' Frado ', ' George '],
   },
   {
     id: 114,
@@ -167,7 +167,7 @@ export const slideshowAwards = [
     id: 119,
     title: ' Occasional / Peeper’s award ',
     description: ' aka Seasonal spices ',
-    recipients: [' Derek aka Delboy ', ' Dorothy Kasibante '],
+    recipients: [' Derek aka Delboy ', ' Dorothy Kasibante ', ' Ronnie Roy ', ' Milton '],
   },
    {
     id: 120,

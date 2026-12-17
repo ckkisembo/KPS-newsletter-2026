@@ -52,7 +52,7 @@ export const galleries = [
       { type: 'image', src: img('/images/spinoffs/reunion/hanging_out.png'), caption: ' Mu Kikadde @Old Timerz ' },
       { type: 'image', src: img('/images/spinoffs/reunion/ishaazi_meetups.png'), caption: ' Ishaaz -ing with Jess, Titus, Nathan, Mark R, Humphrey, Martha N... and a blackboard... ' },
       { type: 'image', src: img('/images/spinoffs/reunion/laughterdoethgood.jpg'), caption: ' laughter doeth good... ' },      
-      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' Peter aka Highlevel. So random! ' },
+      { type: 'image', src: img('/images/spinoffs/reunion/posemerchants.jpg'), caption: ' Peter aka High level. So random! ' },
       { type: 'image', src: img('/images/spinoffs/reunion/smileforcam.jpg'), caption: ' On the house ? ' },
       { type: 'image', src: img('/images/spinoffs/reunion/togetheragain.jpg'), caption: ' Dr. Albert, Martha N, Norah, Paula, Anita, Martha MK, Jess, Titus ' },
       { type: 'image', src: img('/images/spinoffs/reunion/whenweall.jpg'), caption: ' Dr. Albert alinakyatugamba ' },

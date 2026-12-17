@@ -20,9 +20,9 @@ export default function ClassifiedAd({
     if (!a) return;
     if (a.paused) a.play().catch((err) => { console.error("Play failed:", err); setPlaying(false); });
     else a.pause();
-  };
+  }; 
 
-  const progress = length ? time / length : 0;
+  const progress = length ? time / length : 0; 
 
   return (
     <aside className="cad" aria-label="Classified advertisement">

@@ -1,5 +1,5 @@
 const contents = [
-  { id: 'Highlights',  label: 'Highlights',  desc: "Ian Update, call to keep supporting our school, a personal story on giving back, how far we've come since reconnecting" },  
+  { id: 'Highlights',  label: 'Highlights',  desc: "A visit with Ian, call to keep supporting our school, a personal story on giving back, how far we've come since reconnecting" },  
   { id: 'Lifestyle',   label: 'Lifestyle',   desc: 'How best to live our lives after 50' },
   { id: 'SpinOffs',    label: 'SpinOffs',     desc: 'What we have all been up to e.g. the sub-groups and the mini get-togethers' },
   { id: 'Tributes', label: 'Tributes', desc: 'Remembering those we have lost' },
