@@ -45,4 +45,11 @@ export const memorialEntries = [
     note: 'rested on November 23, 2026',
   },
 
+  {
+    id: 8,
+    name: ' Professor Wilson Byarugaba Njunwoha ',
+    relation: " Father of Moses Byarugaba ",
+    note: 'rested on December 18, 2026',
+  },
+
 ];

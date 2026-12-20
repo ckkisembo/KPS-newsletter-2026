@@ -33,6 +33,6 @@ export const adsAfterReminder = [ ];
 
 // Left column, under Shout Outs
 export const adsAfterShoutOuts = [
-  { src: img('/images/highlights/kembabazi.jpg'), label: "Janet's Kembabazi authentic UG food" },
+  { src: img('/images/highlights/kembabazi.jpg'), label: " Moses' Kembabazi authentic UG food" },
   { src: img('/images/highlights/sonnyad.jpg'), label: "Sonny's Freight Solutions" },  
 ];
